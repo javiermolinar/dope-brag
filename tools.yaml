@@ -1,0 +1,36 @@
+# Tool configuration for weekly-recap.
+#
+# Everything is enabled by default. If a CLI is missing or auth is unavailable,
+# weekly-recap should warn and continue with the sources it can read.
+#
+# Replace `cli` with the command your environment uses.
+
+source_control:
+  enabled: true
+  provider: github
+  cli: gh
+
+code_review:
+  enabled: true
+  provider: github
+  cli: gh
+
+planning:
+  enabled: true
+  provider: github
+  cli: gh
+
+chat:
+  enabled: true
+  provider: slack
+  cli: slackcli
+
+calendar:
+  enabled: true
+  provider: google-workspace
+  cli: gws
+
+docs:
+  enabled: true
+  provider: google-workspace
+  cli: gws

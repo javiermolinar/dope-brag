@@ -1,0 +1,15 @@
+# Optional project tagging for weekly-recap.
+#
+# Keep this file small. Leave `projects: []` if repository-level grouping is
+# enough. First match wins.
+
+projects: []
+
+# Optional: incident/war-room channel naming convention.
+incident_channel_regex: "^i-\\d{4}-\\d{2}-\\d{2}"
+
+# Optional: channels whose activity should make a brag candidate when chat is readable.
+brag_qualifying_channels: []
+
+# Optional: workgroup channel prefix for unclaimed channels when chat is readable.
+catch_all_wg_prefix: "wg-"

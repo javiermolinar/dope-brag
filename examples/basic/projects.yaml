@@ -1,0 +1,22 @@
+projects:
+  - id: checkout-latency
+    weekly_doc_heading: "Checkout latency"
+    tags:
+      github_repos: ["example/api-platform"]
+      pr_title_contains: ["checkout", "latency", "cache"]
+
+  - id: release-readiness
+    weekly_doc_heading: "Release readiness"
+    tags:
+      github_repos: ["example/deployment-playbooks"]
+      pr_title_contains: ["rollback", "release", "readiness"]
+
+  - id: public-sdk
+    weekly_doc_heading: "Public SDK"
+    tags:
+      github_repos: ["example/public-sdk"]
+      pr_title_contains: ["sdk", "auth", "retry", "example"]
+
+incident_channel_regex: "^i-\\d{4}-\\d{2}-\\d{2}"
+brag_qualifying_channels: []
+catch_all_wg_prefix: "wg-"

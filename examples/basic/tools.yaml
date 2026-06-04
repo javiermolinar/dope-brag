@@ -1,0 +1,29 @@
+source_control:
+  enabled: true
+  provider: github
+  cli: gh
+
+code_review:
+  enabled: true
+  provider: github
+  cli: gh
+
+planning:
+  enabled: true
+  provider: github
+  cli: gh
+
+chat:
+  enabled: true
+  provider: slack
+  cli: slackcli
+
+calendar:
+  enabled: true
+  provider: google-workspace
+  cli: gws
+
+docs:
+  enabled: true
+  provider: google-workspace
+  cli: gws

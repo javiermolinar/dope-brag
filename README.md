@@ -112,15 +112,6 @@ deduplicates, warns about gaps, and appends source-backed Wins.
 Before sharing: delete the methodology footer, verify every number and link,
 remove weak claims, and tighten the voice.
 
-## Layout
-
-```text
-.agents/skills/   symlinks for agents using the `.agents` convention
-.claude/skills/   symlinks for agents using the `.claude` convention
-weekly-recap/     SKILL.md, rubric.md
-brag-summarize/   SKILL.md, TEMPLATE.md, VOICE.md, GOALS.md
-examples/basic/   synthetic fixture
-```
 
 ## Privacy
 

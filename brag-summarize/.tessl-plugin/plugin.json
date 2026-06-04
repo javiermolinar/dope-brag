@@ -1,0 +1,8 @@
+{
+  "name": "javiermolinar/brag-summarize",
+  "description": "Append a source-backed, impact-first brag-doc roll-up from repo-local weekly-recap outputs. Use for accomplishments, achievements, wins tracker updates, performance summaries, monthly/quarterly brag summaries, or custom-period roll-ups that append Wins to an existing local brag doc while deduplicating prior claims.",
+  "skills": [
+    "."
+  ],
+  "version": "0.1.0"
+}

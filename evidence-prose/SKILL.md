@@ -118,45 +118,7 @@ Replace it with a fact about what the person owned, how far the work reached, wh
 
 ### Ownership must match the evidence
 
-Use the strongest accurate verb, not the strongest-sounding verb.
-
-When direct ownership is supported:
-
-- led
-- designed
-- authored
-- implemented
-- drove
-- established
-- introduced
-- defined
-- owned
-- coordinated
-- resolved
-- initiated
-- shaped
-
-When the evidence supports contribution rather than ownership:
-
-- contributed to
-- supported
-- partnered on
-- reviewed
-- helped implement
-- advised
-- participated in
-
-If another engineer led a migration and the person supplied two implementation changes:
-
-Weak:
-
-> I led the migration.
-
-Better:
-
-> I contributed two implementation changes to the migration, resolving the compatibility issues in the components I owned.
-
-Never upgrade contribution into ownership merely to improve the prose.
+Use the strongest accurate verb, not the strongest-sounding verb. Never upgrade contribution into ownership merely to improve the prose.
 
 ### Outcome is not activity
 
@@ -166,33 +128,9 @@ For every impact statement, ask:
 
 Do not present instrumentation as improvement, shipping as adoption, internal use as external value, or an intended outcome as demonstrated.
 
-Weak:
-
-> **Impact:** I shipped the feature across multiple repositories.
-
-Better:
-
-> **Impact:** The capability is now reachable through the main product and shared CLI surfaces, giving users a consistent path instead of a repository-specific experiment. Adoption has not yet been measured.
-
-Weak:
-
-> I improved latency by adding instrumentation.
-
-Better:
-
-> I added latency instrumentation to establish the baseline needed to measure whether later changes improve performance.
-
 ### Pattern requires repetition
 
 Use multiple examples to show movement such as implementation → architecture, project → platform, or local expertise → broader influence. Do not infer sustained trajectory from one isolated example.
-
-Weak:
-
-> This project shows that I operate as an organization-wide technical leader.
-
-Better:
-
-> Across three quarters, my work expanded from owning one migration to designing a shared compatibility layer and establishing its cross-team rollout process.
 
 ### Preserve useful caveats
 

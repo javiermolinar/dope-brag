@@ -74,9 +74,9 @@ docs:           { enabled: true, provider: google-workspace, cli: gws }
 When the user wants to use this repo with an existing private brag workspace:
 
 - Prefer repo-local skill symlinks in the private workspace:
-  `.agents/skills/{weekly-recap,brag-summarize}` and
-  `.claude/skills/{weekly-recap,brag-summarize}` pointing at the canonical
-  skill directories.
+  `.agents/skills/{weekly-recap,brag-summarize,evidence-prose}` and
+  `.claude/skills/{weekly-recap,brag-summarize,evidence-prose}` pointing at the
+  canonical skill directories.
 - Copy root config files into that workspace only when asked: `tools.yaml`,
   `projects.yaml`, `goals.md`.
 - Do not copy private workspace data back into this repo, except fully

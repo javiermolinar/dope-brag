@@ -1,10 +1,12 @@
 # Dope Brag
 
-Opinionated, source-backed brag-doc workflow.
+Opinionated, source-backed workflow for collecting accomplishments and turning
+them into credible professional prose.
 
 Collect weekly evidence, promote only the strongest work into brag candidates,
-and periodically append reviewed Wins to your brag doc. Focus on impact: what
-changed, who benefited, and why it mattered.
+and periodically append reviewed Wins to your brag doc. Use the same evidence
+to draft promotion cases, self-reviews, interview stories, and stakeholder
+updates. Focus on impact: what changed, who benefited, and why it mattered.
 
 Generated prose is a draft. Review it, rewrite it, add your voice, and delete
 weak claims. Do not slop-bomb a shared document.
@@ -26,6 +28,7 @@ Open your coding agent in this repo:
 ```text
 /weekly-recap
 /brag-summarize
+/evidence-prose
 ```
 
 Skill discovery is wired through repo-local symlinks:
@@ -33,13 +36,15 @@ Skill discovery is wired through repo-local symlinks:
 ```text
 .agents/skills/weekly-recap     -> ../../weekly-recap
 .agents/skills/brag-summarize   -> ../../brag-summarize
+.agents/skills/evidence-prose   -> ../../evidence-prose
 .claude/skills/weekly-recap     -> ../../weekly-recap
 .claude/skills/brag-summarize   -> ../../brag-summarize
+.claude/skills/evidence-prose   -> ../../evidence-prose
 ```
 
 Use lowercase `skills/`; the skill file itself is uppercase `SKILL.md`. If your
-agent uses a different command syntax, ask it to run the `weekly-recap` or
-`brag-summarize` skill.
+agent uses a different command syntax, ask it to run the `weekly-recap`,
+`brag-summarize`, or `evidence-prose` skill.
 
 ## Requirements
 
@@ -108,6 +113,17 @@ Monthly or quarterly:
 
 Reads `weekly/`, applies `brag-summarize/{TEMPLATE,VOICE,GOALS}.md`,
 deduplicates, warns about gaps, and appends source-backed Wins.
+
+As needed:
+
+```text
+/evidence-prose turn these wins into a promotion-case summary
+```
+
+`evidence-prose` also works independently from the weekly workflow. It turns
+supplied evidence into calibrated professional prose, preserves the distinction
+between ownership and contribution, and identifies missing proof instead of
+inventing it.
 
 Before sharing: delete the methodology footer, verify every number and link,
 remove weak claims, and tighten the voice.

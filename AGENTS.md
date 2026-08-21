@@ -16,6 +16,9 @@ these skills.
 - Generated weekly/brag outputs may contain private evidence. Do not commit
   them unless they are explicitly synthetic examples under an `examples/`
   directory.
+- Treat `evidence-prose/evals/cases.md` as behavioral regression fixtures.
+  Update them when evidence calibration, output shape, or destination behavior
+  changes.
 - Weekly recap sources default to enabled. A cloned workspace should still be
   usable when only GitHub is available; missing non-GitHub sources should warn,
   not fail.

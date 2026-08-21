@@ -10,7 +10,7 @@ Source: https://staffeng.com/faq/
 
 ## Brag-document practice
 
-A published account from a Meta software engineer describes maintaining a weekly brag document organized around dimensions such as project impact, direction, excellence, and people. The useful general principle is to preserve evidence continuously and inspect it for gaps before a high-stakes review.
+A published engineering account describes maintaining a weekly brag document organized around dimensions such as project impact, direction, excellence, and people. The useful general principle is to preserve evidence continuously and inspect it for gaps before a high-stakes review.
 
 Source: https://www.linkedin.com/top-content/career/career-achievement-milestones/how-engineers-document-career-achievements/
 

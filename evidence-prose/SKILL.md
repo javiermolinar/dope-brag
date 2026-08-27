@@ -189,7 +189,7 @@ Keep the evidence model stable and change the emphasis:
 
 - **Promotion:** next-level scope, ownership, leverage, architecture, influence, and sustained trajectory.
 - **Self-review:** contribution, outcomes, judgment, growth, lessons, and limitations.
-- **Brag document:** recall, concrete wins, decisions, feedback, links, experiments, and unfinished work.
+- **Brag document:** a lean ledger of curated wins with ownership, impact, source links, and only the context needed for future reuse.
 - **Interview story:** context/problem → personal action/judgment → result → lesson.
 - **Pitch:** problem → why it matters → evidence or approach → tradeoffs → outcome → next step.
 - **Nomination:** significance, reach, originality, and concrete contribution in the requested perspective.

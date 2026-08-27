@@ -6,7 +6,7 @@ Use this reference when adapting the same evidence to a specific audience or doc
 
 - **Promotion:** emphasize next-level scope, ownership, leverage, architecture, influence, and sustained trajectory.
 - **Self-review:** emphasize contribution, outcomes, judgment, growth, lessons, and limitations.
-- **Brag document:** optimize for recall; preserve wins, decisions, feedback, links, experiments, and unfinished work.
+- **Brag document:** preserve a lean ledger of curated wins with ownership, impact, source links, and only the context needed for later writing.
 - **Interview story:** use context/problem → personal action/judgment → result → lesson; make ownership unmistakable.
 - **Project, proposal, or leadership pitch:** use problem → why it matters → evidence or proposed approach → tradeoffs → expected or demonstrated outcome → next step.
 - **Award or nomination:** emphasize significance, reach, originality, and concrete contribution; avoid superlatives and match the requested perspective.
@@ -16,7 +16,15 @@ Separate demonstrated outcomes from forecasts, plans, and experiments in every d
 
 ## Evidence-capture mode
 
-Use for brag documents and source notes. Optimize for recall and future reuse. Preserve detail, including small wins, experiments, decisions, feedback, links, and unfinished work.
+Use for weekly evidence and source notes. Preserve small wins, experiments,
+decisions, feedback, links, and unfinished work so later curation has enough
+context.
+
+## Wins-ledger mode
+
+Use for the canonical brag document. Promote source-backed accomplishments from
+the evidence layer, merge related activity into coherent Wins, and retain only
+ownership, impact, evidence, and context needed for future reuse.
 
 ## Case-building mode
 
@@ -44,48 +52,31 @@ For a group of accomplishments:
 
 Do not turn the material into a résumé unless the user explicitly asks for one.
 
-## Established brag-document structures
+## Brag-document structure
 
-When the user already has an established structure, preserve it unless they request a different format. A structure may include:
+Unless the user supplies another format, treat a brag document as a lean Wins
+ledger:
 
-```text
-## Summary
+```md
+# Wins
 
-## Key Learnings
+## <period>
 
-## Looking Forward
-
-## Strategic Leadership & Architecture
-
-### Win: <name>
-
-<main narrative>
-
-**Impact:** <what changed>
-
-**Challenges & Learnings:** <what made it difficult or what was learned>
-
-**Goal alignment:** <why it matters relative to the stated goal>
-
-## Engineering Leverage & Efficiency
-
-### Win: <name>
-...
-
-## Technical Leadership & Community
-
-### Win: <name>
-...
-
-## Reliability & Operational Response
-
-### Win: <name>
-...
-
-## Summary Statistics
+### <Win title>
+- **Date:** <date or period>
+- **What I did:** <ownership and action>
+- **Impact:** <what changed and scope>
+- **Evidence:** <source links>
+- **Context:** <optional constraint or interpretation detail>
 ```
 
-Do not replace an established user format with a generic framework without instruction.
+Keep summaries, themes, learnings, future plans, goals, statistics, competency
+mapping, and other presentation fields out of the canonical ledger. Generate
+them for the destination when requested.
+
+When the user already has another established structure, preserve it unless
+they request a change. Do not impose the Wins ledger, STAR, a résumé, or another
+generic framework on an existing document.
 
 ## Forward-looking material
 

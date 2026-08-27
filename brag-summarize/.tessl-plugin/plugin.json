@@ -1,8 +1,8 @@
 {
   "name": "javiermolinar/brag-summarize",
-  "description": "Append a source-backed, impact-first brag-doc roll-up from repo-local weekly-recap outputs. Use for accomplishments, achievements, wins tracker updates, performance summaries, monthly/quarterly brag summaries, or custom-period roll-ups that append Wins to an existing local brag doc while deduplicating prior claims.",
+  "description": "Curate and append source-backed Wins from repo-local weekly evidence to an existing Markdown Wins ledger while deduplicating prior entries. Use evidence-prose for promotion cases, self-reviews, summaries, and other audience-specific writing.",
   "skills": [
     "."
   ],
-  "version": "0.1.0"
+  "version": "0.2.0"
 }

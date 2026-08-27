@@ -1,8 +1,8 @@
 {
   "name": "javiermolinar/weekly-recap",
-  "description": "Generate a repo-local weekly delivery recap from GitHub, Slack, calendar, and docs evidence by default, using best-effort collection for unavailable non-GitHub sources. Produces recap, status update, and brag-candidate files. Use when the user asks for a weekly summary, weekly report, status report, standup notes, progress update, accomplishments list, what they did this week, or what they accomplished.",
+  "description": "Collect a source-backed weekly recap from GitHub, chat, calendar, docs, and other configured tools, using best-effort collection when sources are unavailable. Produces a source recap, a disposable status update, and a lean list of brag candidates.",
   "skills": [
     "."
   ],
-  "version": "0.1.0"
+  "version": "0.2.0"
 }
